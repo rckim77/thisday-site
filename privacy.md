@@ -5,7 +5,7 @@ description: Privacy Policy for This Day, the iOS photo cleanup app. What data w
 permalink: /privacy/
 ---
 
-Last updated: June 20, 2026
+Last updated: December 31, 2026
 
 This Day ("we", "us", or "our") helps you review photos and videos from prior years so you can clean up storage in small daily batches.
 
@@ -29,6 +29,8 @@ If you grant Photos permission, This Day accesses your Photos library on your de
 - Export selected items to the iOS share sheet when you explicitly choose share actions
 - Add selected items to an editable Photos album when you explicitly choose the Add to Album share action
 
+When viewing the details of a photo with saved location coordinates, This Day may use Apple Maps to resolve those coordinates to a city or region name.
+
 We do not require account creation to use the app.
 
 ### b) Notification settings
@@ -45,9 +47,11 @@ We use RevenueCat to help provide subscription functionality. RevenueCat may pro
 
 This Day uses Firebase Analytics to understand app usage and improve the product. Analytics events may include app screens viewed and in-app actions such as reminder interactions, duplicate detection and review usage, Live Photo conversion, Add to Album share actions, Achievements and streak activity, premium paywall interactions, and cleanup progress events.
 
+If you take a screenshot while using This Day, Firebase Analytics may receive an event identifying the app screen you were viewing. This Day does not access or upload the screenshot image, or include photo or video identifiers, filenames, or location information in that event.
+
 This Day also uses Firebase Crashlytics to help diagnose crashes and stability issues. Firebase may process related app instance, device, crash, and diagnostic data needed to provide these services.
 
-### e) Local app preferences and progress
+### e) Local app preferences, progress, and iCloud
 
 This Day stores app settings and progress locally on your device, including values such as:
 
@@ -55,6 +59,8 @@ This Day stores app settings and progress locally on your device, including valu
 - Sort and appearance preferences
 - Streak, Achievements, and milestone progress
 - Total deleted storage counter
+
+When iCloud is available, This Day uses the private iCloud database associated with your Apple Account to sync streak history and back up the lifetime estimated storage reclaimed. This progress sync includes streak activity dates and progress values, not your photos or videos.
 
 ### f) Feedback email
 
@@ -81,7 +87,7 @@ We do not upload your photo/video library to our own servers as part of normal a
 
 We share limited information with service providers only as needed to operate the app, including:
 
-- Apple, for App Store purchases, subscription billing, notifications, and platform services
+- Apple, for App Store purchases, subscription billing, notifications, iCloud progress sync, Apple Maps location lookup, and other platform services
 - RevenueCat, for subscription validation, entitlement status, and subscription management support
 - Google Firebase, for product analytics and crash diagnostics
 
@@ -89,7 +95,7 @@ Data may also leave your device when you explicitly choose to share content via 
 
 ## 5. Retention and Deletion
 
-Because core app data is stored on-device, you can remove it by uninstalling the app or resetting app preferences where available.
+You can remove locally stored app preferences and progress by uninstalling the app or resetting app preferences where available. Streak history and lifetime cleanup progress synced to iCloud may remain available for restoration after uninstalling or reinstalling the app.
 
 Photo/video deletion actions are performed through Apple Photos APIs and follow Apple Photos behavior (for example, items may move to "Recently Deleted" before permanent removal).
 
